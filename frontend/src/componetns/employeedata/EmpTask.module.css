@@ -1,0 +1,102 @@
+.main {
+    width: 80%;
+    height: 100vh;
+    background-color: rgb(50, 49, 49);
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.main h2 {
+    color: white;
+}
+
+
+.sub {
+    width: 80%
+}
+
+.emp {
+    margin-top: 120px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.emp1 {
+    box-shadow: 0 0 2px white;
+    padding: 20px;
+    width: 42%;
+    border-radius: 10px;
+}
+
+p {
+    color: white;
+    font-weight: 500;
+    margin: 5px;
+    font-size: 20px;
+}
+
+.cnlbtn {
+    padding: 6px;
+    border: none;
+    border-radius: 5px;
+    text-transform: capitalize;
+    background-color: #EF4444;
+    color: white;
+    margin-left: 10px;
+}
+
+.btn4 {
+    padding: 6px;
+    border: none;
+    border-radius: 5px;
+    text-transform: capitalize;
+    background-color: #EF4444;
+    color: white;
+    margin-left: 10px;
+}
+
+
+.btn1 {
+    padding: 6px;
+    border: none;
+    border-radius: 5px;
+    text-transform: capitalize;
+    background-color: #22C55E;
+
+}
+
+.btn1:hover {
+    box-shadow: 0 0 5px rgb(120, 119, 119);
+}
+
+.btn2 {
+    padding: 6px;
+    border: none;
+    border-radius: 5px;
+    text-transform: capitalize;
+    background-color: #3B82F6;
+    color: white;
+
+}
+
+.btn2:hover {
+    box-shadow: 0 0 5px rgb(120, 119, 119);
+}
+
+
+.btn3 {
+    padding: 6px;
+    border: none;
+    border-radius: 5px;
+    text-transform: capitalize;
+    background-color: #16A34A;
+    color: white;
+
+
+}
