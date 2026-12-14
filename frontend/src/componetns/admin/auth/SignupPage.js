@@ -3,7 +3,7 @@ import mystyle from './Singup.module.css';
 import { actions } from '../../Store';
 // import axios from 'axios';
 import { useDispatch, useSelector } from 'react-redux';
-import { useNavigate } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import axios from 'axios';
 
 
