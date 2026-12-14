@@ -94,7 +94,7 @@ const LoginPage = () => {
 
             <div className={mystyle.sub}>
 
-                <h3>If you hava alredy a accound plz  <a href="/login">login</a></h3>
+                <h3>If you hava alredy a accound plz  <Link to="/login">login</Link></h3>
 
                 <input type="text" placeholder="Enter Your Name" onChange={getName} />
                 <input type="email" placeholder="Enter Your Email " onChange={getEmail} />
