@@ -56,7 +56,7 @@ const ComHomepage = () => {
                 </div>
             </div>
             <div className={mystyle.sect1}>
-                <h3>Task Tracker Project is done, plz click on Login or Signup.</h3>
+                <h3>Task Tracker Project is done, plz click on Login or Signup</h3>
             </div>
 
         </div>
